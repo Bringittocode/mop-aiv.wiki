@@ -19,5 +19,7 @@
   * [Get column](https://github.com/Bringittocode/mop-aiv/wiki/usage/#get-column)
   * [Respond code](https://github.com/Bringittocode/mop-aiv/wiki/usage#responds-code)
   * [number of rows](https://github.com/Bringittocode/mop-aiv/wiki/usage#number_of_rows)
+  * [using master key](https://github.com/Bringittocode/mop-aiv/wiki/usage#master_key)
+  * [showing error](https://github.com/Bringittocode/mop-aiv/wiki/usage#show_error)
   
 
