@@ -13,12 +13,11 @@
 # **USAGE**
 
   * [Connecting](https://github.com/Bringittocode/mop-aiv/wiki/usage#connecting)
-  * [Query](https://github.com/Bringittocode/mop-aiv/wiki/usage#query)
   * [Bind parameter](https://github.com/Bringittocode/mop-aiv/wiki/usage#bind-parameter)
   * [Run a query](https://github.com/Bringittocode/mop-aiv/wiki/usage/#run-a-query)
   * [Add query](https://github.com/Bringittocode/mop-aiv/wiki/usage/#add-query)
   * [Get column](https://github.com/Bringittocode/mop-aiv/wiki/usage/#get-column)
-  * [Error](https://github.com/Bringittocode/mop-aiv/wiki/usage#error)
+  * [Respond code](https://github.com/Bringittocode/mop-aiv/wiki/usage#responds-code)
   * [number of rows](https://github.com/Bringittocode/mop-aiv/wiki/usage#number_of_rows)
   
 
